@@ -50,34 +50,116 @@ $ npm install --save @fullcalendar/react @fullcalendar/daygrid
 ```
 meteor npm run start
 
-> meteor-application-template-react@ start C:\Users\Len Nguyen\Documents\GitHub\ics-study-hub\app
+> meteor-application-template-react@ start C:\Users\Len Nguyen\Documents\GitHub\ics427-project\app
 > meteor --no-release-check --exclude-archs web.browser.legacy,web.cordova --settings ../config/settings.development.json
 
-[[[[[ C:\Users\Len Nguyen\Documents\GitHub\ics-study-hub\app ]]]]]
+[[[[[ C:\Users\Len Nguyen\Documents\GitHub\ics427-project\app ]]]]]
 
 => Started proxy.
 => Started MongoDB.
-W20201130-22:47:36.140(-10)? (STDERR) Note: you are using a pure-JavaScript implementation of bcrypt.
-W20201130-22:47:36.187(-10)? (STDERR) While this implementation will work correctly, it is known to be
-W20201130-22:47:36.187(-10)? (STDERR) approximately three times slower than the native implementation.
-W20201130-22:47:36.188(-10)? (STDERR) In order to use the native implementation instead, run
-W20201130-22:47:36.188(-10)? (STDERR)
-W20201130-22:47:36.188(-10)? (STDERR)   meteor npm install --save bcrypt
-W20201130-22:47:36.188(-10)? (STDERR)
-W20201130-22:47:36.189(-10)? (STDERR) in the root directory of your application.
-I20201130-22:47:37.554(-10)? Creating the default user(s)
-I20201130-22:47:37.554(-10)?   Creating user admin@foo.com.
-I20201130-22:47:37.772(-10)?   Creating user john@foo.com.
-I20201130-22:47:37.965(-10)? Creating default data.
-I20201130-22:47:37.965(-10)?   Adding: Johnny Johnson (john@foo.com)
-I20201130-22:47:37.988(-10)?   Adding: Amanda McPhearson (john@foo.com)
-I20201130-22:47:37.990(-10)? Creating default leaderboard.
-I20201130-22:47:37.990(-10)?   Adding: Philip Johnson (john@foo.com)
-I20201130-22:47:38.010(-10)?   Adding: Henri Casanova (john@foo.com)
-I20201130-22:47:38.095(-10)? Monti APM: completed instrumenting the app
+W20210430-14:45:33.558(-10)? (STDERR) Note: you are using a pure-JavaScript implementation of bcrypt.
+W20210430-14:45:33.626(-10)? (STDERR) While this implementation will work correctly, it is known to be
+W20210430-14:45:33.627(-10)? (STDERR) approximately three times slower than the native implementation.
+W20210430-14:45:33.627(-10)? (STDERR) In order to use the native implementation instead, run
+W20210430-14:45:33.627(-10)? (STDERR) 
+W20210430-14:45:33.627(-10)? (STDERR)   meteor npm install --save bcrypt
+W20210430-14:45:33.627(-10)? (STDERR) 
+W20210430-14:45:33.628(-10)? (STDERR) in the root directory of your application.
+I20210430-14:45:34.783(-10)? Creating the default user(s)
+I20210430-14:45:34.783(-10)?   Creating user admin@foo.com.
+I20210430-14:45:35.012(-10)?   Creating user john@foo.com.
+I20210430-14:45:35.197(-10)? User Count: 2
+I20210430-14:45:35.198(-10)? Getting additional users.
+I20210430-14:45:35.198(-10)? Loading user data from private/data.json
+I20210430-14:45:35.198(-10)?   Creating user admin1@foo.com.
+I20210430-14:45:35.386(-10)?   Creating user admin2@foo.com.
+I20210430-14:45:35.573(-10)?   Creating user admin3@foo.com.
+I20210430-14:45:35.760(-10)?   Creating user eharmon@chessreview.com.
+I20210430-14:45:35.943(-10)?   Creating user cdiggory@hogwarts.edu.
+I20210430-14:45:36.124(-10)?   Creating user charlie.kelly@sunny.com.
+I20210430-14:45:36.305(-10)?   Creating user nickmiller@clydes.com.
+I20210430-14:45:36.484(-10)?   Creating user schmidt@assstrat.com.
+I20210430-14:45:36.663(-10)?   Creating user michael.scott@michaelscottpapercompany.com.
+I20210430-14:45:36.847(-10)?   Creating user fryder@disney.com.
+I20210430-14:45:37.033(-10)?   Creating user regionalmanager@dundermifflin.com.
+I20210430-14:45:37.213(-10)?   Creating user john@doe.com.
+I20210430-14:45:37.395(-10)?   Creating user mgray@greyslonememorial.com.
+I20210430-14:45:37.577(-10)?   Creating user scooper@caltech.edu.
+I20210430-14:45:37.762(-10)?   Creating user jon@nightswatch.org.
+I20210430-14:45:37.945(-10)?   Creating user chanandler@aol.com.
+I20210430-14:45:38.125(-10)?   Creating user gellar@dinomuseum.org.
+I20210430-14:45:38.303(-10)?   Creating user lemon@thegirlieshow.com.
+I20210430-14:45:38.481(-10)?   Creating user gilmore@aol.com.
+I20210430-14:45:38.663(-10)?   Creating user tommy@picklesinventions.com.
+I20210430-14:45:38.844(-10)?   Creating user morgan@flpd.com.
+I20210430-14:45:39.024(-10)?   Creating user house@md.edu.
+I20210430-14:45:39.205(-10)?   Creating user pparker@nyu.edu.
+I20210430-14:45:39.387(-10)? User Count: 25
+I20210430-14:45:39.394(-10)? Creating default data.
+I20210430-14:45:39.394(-10)?   Adding to sessions: Johnny Johnson (john@foo.com)
+I20210430-14:45:39.415(-10)?   Adding to sessions: Amanda McPhearson (john@foo.com)
+I20210430-14:45:39.419(-10)? Creating default leaderboard.
+I20210430-14:45:39.419(-10)?   Adding leaderboard: Philip Johnson (john@foo.com)
+I20210430-14:45:39.427(-10)?   Adding leaderboard: Henri Casanova (john@foo.com)
+I20210430-14:45:39.430(-10)? Loading data from private/data.json
+I20210430-14:45:39.431(-10)?   Adding to sessions: Elizabeth Harmon (eharmon@chessreview.com)
+I20210430-14:45:39.433(-10)?   Adding to sessions: Cedric Diggory (cdiggory@hogwarts.edu)
+I20210430-14:45:39.434(-10)?   Adding to sessions: Charlie Kelly (charlie.kelly@sunny.com)
+I20210430-14:45:39.436(-10)?   Adding to sessions: Nick Miller (nickmiller@clydes.com)
+I20210430-14:45:39.438(-10)?   Adding to sessions: Winston Schmidt (schmidt@assstrat.com)
+I20210430-14:45:39.439(-10)?   Adding to sessions: Michael Scott (michael.scott@michaelscottpapercompany.com)
+I20210430-14:45:39.441(-10)?   Adding to sessions: Flynn Ryder (fryder@disney.com)
+I20210430-14:45:39.442(-10)?   Adding to sessions: Dwight Schrute (regionalmanager@dundermifflin.com)
+I20210430-14:45:39.444(-10)?   Adding to sessions: Walter White (john@doe.com)
+I20210430-14:45:39.445(-10)?   Adding to sessions: Meredith Gray (mgray@greyslonememorial.com)
+I20210430-14:45:39.447(-10)?   Adding to sessions: Sheldon Cooper (scooper@caltech.edu)
+I20210430-14:45:39.448(-10)?   Adding to sessions: Jon Snow (jon@nightswatch.org)
+I20210430-14:45:39.450(-10)?   Adding to sessions: Chanandler Bong (chanandler@aol.com)
+I20210430-14:45:39.451(-10)?   Adding to sessions: Ross Gellar (gellar@dinomuseum.org)
+I20210430-14:45:39.453(-10)?   Adding to sessions: Liz Lemon (lemon@thegirlieshow.com)
+I20210430-14:45:39.454(-10)?   Adding to sessions: Lorelai Gilmore (gilmore@aol.com)
+I20210430-14:45:39.456(-10)?   Adding to sessions: Tommy Pickles (tommy@picklesinventions.com)
+I20210430-14:45:39.457(-10)?   Adding to sessions: Dexter Morgan (morgan@flpd.com)
+I20210430-14:45:39.459(-10)?   Adding to sessions: Gregory House (house@md.edu)
+I20210430-14:45:39.460(-10)?   Adding to sessions: Peter Parker (pparker@nyu.edu)
+I20210430-14:45:39.464(-10)?   Adding to sessions: Jared Dunn (john@foo.com)
+I20210430-14:45:39.465(-10)?   Adding to sessions: Jim Halpert (john@foo.com)
+I20210430-14:45:39.468(-10)?   Adding to sessions: Glen Rhee (john@foo.com)
+I20210430-14:45:39.469(-10)?   Adding to sessions: Lucille Bluth (john@foo.com)
+I20210430-14:45:39.471(-10)?   Adding to sessions: Lizzy Mcguire (john@foo.com)
+I20210430-14:45:39.472(-10)?   Adding to sessions: Chuckie Finster (john@foo.com)
+I20210430-14:45:39.474(-10)?   Adding to sessions: Huey Freeman (john@foo.com)
+I20210430-14:45:39.475(-10)?   Adding to sessions: James Smith (john@foo.com)
+I20210430-14:45:39.477(-10)?   Adding to sessions: Maria Garcia (john@foo.com)
+I20210430-14:45:39.479(-10)?   Adding to sessions: David Cross (john@foo.com)
+I20210430-14:45:39.481(-10)?   Adding to sessions: Mike McCarthy (john@foo.com)
+I20210430-14:45:39.482(-10)?   Adding to sessions: Mike Tomlin (john@foo.com)
+I20210430-14:45:39.484(-10)?   Adding to sessions: Jeremy Lin (john@foo.com)
+I20210430-14:45:39.485(-10)?   Adding to sessions: Alfred Alcott (john@foo.com)
+I20210430-14:45:39.487(-10)?   Adding to sessions: Eric Buchanon (john@foo.com)
+I20210430-14:45:39.488(-10)?   Adding to sessions: Luke Deems (john@foo.com)
+I20210430-14:45:39.490(-10)?   Adding to sessions: Alice Hopper (john@foo.com)
+I20210430-14:45:39.491(-10)?   Adding to sessions: Felix Allano (john@foo.com)
+I20210430-14:45:39.493(-10)?   Adding to sessions: Bethany Dobs (john@foo.com)
+I20210430-14:45:39.494(-10)?   Adding to sessions: Christine Carson (john@foo.com)
+I20210430-14:45:39.496(-10)?   Adding to sessions: Albert Antonio (john@foo.com)
+I20210430-14:45:39.498(-10)?   Adding to sessions: Richard Wright (john@foo.com)
+I20210430-14:45:39.500(-10)?   Adding to sessions: Lillian Alcos (john@foo.com)
+I20210430-14:45:39.502(-10)?   Adding to sessions: Susan Marsas (john@foo.com)
+I20210430-14:45:39.503(-10)?   Adding to sessions: Kawika Anderson (john@foo.com)
+I20210430-14:45:39.505(-10)?   Adding to sessions: Lucy Deeds (john@foo.com)
+I20210430-14:45:39.507(-10)?   Adding to sessions: Molly Winterbottom (john@foo.com)
+I20210430-14:45:39.508(-10)?   Adding to sessions: Tony Chopper (john@foo.com)
+I20210430-14:45:39.510(-10)?   Adding to sessions: Red Milkerson (john@foo.com)
+I20210430-14:45:39.512(-10)?   Adding to sessions: Bell Adam (john@foo.com)
+I20210430-14:45:39.514(-10)?   Adding to sessions: Milton Rice (john@foo.com)
+I20210430-14:45:39.516(-10)?   Adding leaderboard: Elizabeth Harmon (eharmon@chessreview.com)
+I20210430-14:45:39.517(-10)?   Adding leaderboard: Michael Scott (michael.scott@michaelscottpapercompany.com)
+I20210430-14:45:39.563(-10)? Monti APM: completed instrumenting the app
 => Started your app.
 
 => App running at: http://localhost:3000/
+
 
 ```
 
@@ -125,3 +207,6 @@ server/
 
 tests/			## Implementation of testcafe to test code
 ```
+
+### Release License
+[Release License](https://github.com/ics-427-project/ics427-project/releases/tag/v1.0)
