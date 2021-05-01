@@ -212,5 +212,5 @@ tests/			## Implementation of testcafe to test code
 Most of the security testing on this application were done manually as there were no automated fuzzing tester that can check every possible scenario so there are possibilities of having a security problem that was not tested in this current release.
 
 ### Release License
-[License](https://github.com/ics-427-project/ics427-project/blob/master/LICENSE)
+[License](https://github.com/ics-427-project/ics427-project/blob/master/LICENSE) and 
 [Release](https://github.com/ics-427-project/ics427-project/releases/tag/v1.0)
