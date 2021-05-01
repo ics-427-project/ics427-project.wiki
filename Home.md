@@ -12,10 +12,7 @@ The name of this application is called Study Hub and it allows for students to m
 ## Contact Us
 
 Group Members:
-Mark Matsuoka
-Len Nguyen
-Tyler Asato
-Rusty Jacinto
+Mark Matsuoka, Len Nguyen, Tyler Asato, Rusty Jacinto
 
 ## User Guide:
 This section provides information of interest to Meteor developers wishing to use this code base as a basis for their own development tasks.
