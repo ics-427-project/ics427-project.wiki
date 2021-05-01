@@ -26,6 +26,7 @@ Second, go to the [ICS-427-Project page](https://github.com/ics-427-project/ics4
 ![image](https://user-images.githubusercontent.com/70462461/116771339-4c250980-a9e6-11eb-9529-3cc7c5fe25a0.png)
 
 Third, go to your newly created repository, and click the "Clone or download" button to download your new GitHub repo to your local file system.  Using [GitHub Desktop](https://desktop.github.com/) is a great choice if you use MacOS or Windows.
+![image](https://user-images.githubusercontent.com/70462461/116771367-960def80-a9e6-11eb-8735-330477b53729.png)
 
 Fourth, cd into the app/ directory of your local copy of the repo, and install third party libraries with:
 
