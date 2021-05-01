@@ -22,6 +22,7 @@ This section provides information of interest to Meteor developers wishing to us
 First, [install Meteor](https://www.meteor.com/install).
 
 Second, go to the [ICS-427-Project page](https://github.com/ics-427-project/ics427-project), and click the "Use this template" button. Complete the dialog box to create a new repository that you own that is initialized with this template's files.
+![image](https://user-images.githubusercontent.com/70462461/116771339-4c250980-a9e6-11eb-9529-3cc7c5fe25a0.png)
 
 Third, go to your newly created repository, and click the "Clone or download" button to download your new GitHub repo to your local file system.  Using [GitHub Desktop](https://desktop.github.com/) is a great choice if you use MacOS or Windows.
 
