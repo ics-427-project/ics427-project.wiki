@@ -8,6 +8,7 @@
 
 ## Home
 The name of this application is called Study Hub and it allows for students to make study sessions with one another through the application. The main feature is the create study session where students can pick their time and date with a description of what they need help in and what class they are in. It will then be posted in a group list where every student can see everyone post and if they want to have a study session or help out that student then they can contact them. Another feature is the leaderboard that gives students an incentive to use the application as they can earn up the points to get certain rewards. 
+![image](https://user-images.githubusercontent.com/70462461/116766170-ce9cd180-a9c4-11eb-8d56-3fe92ee3654e.png)
 
 ## Contact Us
 
