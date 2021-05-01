@@ -208,5 +208,8 @@ server/
 tests/			## Implementation of testcafe to test code
 ```
 
+### Security Notes
+Most of the security testing on this application were done manually as there were no automated fuzzing tester that can check every possible scenario so there are possibilities of having a security problem that was not tested in this current release.
+
 ### Release License
 [Release License](https://github.com/ics-427-project/ics427-project/releases/tag/v1.0)
